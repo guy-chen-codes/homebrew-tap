@@ -1,6 +1,6 @@
 cask "iloader" do
-  version "2.3.6"
-  sha256 "5b8d9ab271ddddd3ed2e0caa3974c3214b5c69867fce2c8763fb4a325e718320"
+  version "2.4.1"
+  sha256 "51b1de6b498d4dc5657bffc0ba218e55693e19715edc4b671217dd7a0c54445b"
   url "https://github.com/nab138/iloader/releases/download/v#{version}/iloader-darwin-universal.dmg"
   name "iLoader"
   desc "Firmware loader tool"
