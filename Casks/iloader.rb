@@ -5,7 +5,6 @@ cask "iloader" do
   name "iLoader"
   desc "Firmware loader tool"
   homepage "https://github.com/nab138/iloader"
-h
   livecheck do
     url :url
     strategy :github_latest
